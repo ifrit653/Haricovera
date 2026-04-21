@@ -1,0 +1,336 @@
+{
+  "themes": [
+    {
+      "id": "animaux",
+      "label": "Animaux",
+      "pairs": [
+        { "civilian": "Lion", "undercover": "Tigre", "clue": "Félin sauvage" },
+        {
+          "civilian": "Dauphin",
+          "undercover": "Requin",
+          "clue": "Animal marin"
+        },
+        {
+          "civilian": "Aigle",
+          "undercover": "Faucon",
+          "clue": "rapace"
+        },
+        { "civilian": "Cheval", "undercover": "Zèbre", "clue": "Équidé" },
+        {
+          "civilian": "Grenouille",
+          "undercover": "Crapaud",
+          "clue": "Amphibien"
+        },
+        {
+          "civilian": "Loup",
+          "undercover": "Renard",
+          "clue": "canine"
+        },
+        {
+          "civilian": "Crocodile",
+          "undercover": "Alligator",
+          "clue": "Reptile"
+        },
+        {
+          "civilian": "Perroquet",
+          "undercover": "Corbeau",
+          "clue": "Oiseau parleur"
+        }
+      ]
+    },
+    {
+      "id": "nourriture",
+      "label": "Nourriture",
+      "pairs": [
+        {
+          "civilian": "Pizza",
+          "undercover": "Tarte flambée",
+          "clue": "Plat plat et rond"
+        },
+        {
+          "civilian": "Croissant",
+          "undercover": "Pain au chocolat",
+          "clue": "Viennoiserie"
+        },
+        {
+          "civilian": "Sushi",
+          "undercover": "Maki",
+          "clue": "Cuisine japonaise"
+        },
+        { "civilian": "Crêpe", "undercover": "Gaufre", "clue": "Pâte cuite" },
+        {
+          "civilian": "Baguette",
+          "undercover": "Ficelle",
+          "clue": "Pain français"
+        },
+        {
+          "civilian": "Camembert",
+          "undercover": "Brie",
+          "clue": "Fromage à pâte molle"
+        },
+        {
+          "civilian": "Éclair",
+          "undercover": "Profiterole",
+          "clue": "Pâtisserie à la crème"
+        },
+        {
+          "civilian": "Couscous",
+          "undercover": "Tajine",
+          "clue": "Plat maghrébin"
+        }
+      ]
+    },
+    {
+      "id": "sports",
+      "label": "Sports",
+      "pairs": [
+        {
+          "civilian": "Football",
+          "undercover": "Rugby",
+          "clue": "Sport de ballon en équipe"
+        },
+        {
+          "civilian": "Natation",
+          "undercover": "Plongée",
+          "clue": "Sport aquatique"
+        },
+        {
+          "civilian": "Tennis",
+          "undercover": "Badminton",
+          "clue": "Sport de raquette"
+        },
+        {
+          "civilian": "Vélo",
+          "undercover": "Trottinette",
+          "clue": "Deux roues"
+        },
+        { "civilian": "Boxe", "undercover": "Karaté", "clue": "Art martial" },
+        {
+          "civilian": "Ski",
+          "undercover": "Snowboard",
+          "clue": "glisse"
+        },
+        {
+          "civilian": "Basket",
+          "undercover": "Handball",
+          "clue": "equipe"
+        },
+        {
+          "civilian": "Escalade",
+          "undercover": "Alpinisme",
+          "clue": "Mongtagne"
+        }
+      ]
+    },
+    {
+      "id": "metiers",
+      "label": "Métiers",
+      "pairs": [
+        {
+          "civilian": "Médecin",
+          "undercover": "Chirurgien",
+          "clue": "Profession médicale"
+        },
+        {
+          "civilian": "Avocat",
+          "undercover": "Juge",
+          "clue": "Profession juridique"
+        },
+        {
+          "civilian": "Pompier",
+          "undercover": "Sauveteur",
+          "clue": "Secours d'urgence"
+        },
+        {
+          "civilian": "Architecte",
+          "undercover": "Ingénieur",
+          "clue": "Construction"
+        },
+        {
+          "civilian": "Cuisinier",
+          "undercover": "Pâtissier",
+          "clue": "Métier de bouche"
+        },
+        { "civilian": "Pilote", "undercover": "Copilote", "clue": "Aviation" },
+        {
+          "civilian": "Photographe",
+          "undercover": "Caméraman",
+          "clue": "Image et vidéo"
+        },
+        {
+          "civilian": "Professeur",
+          "undercover": "Formateur",
+          "clue": "Enseignement"
+        }
+      ]
+    },
+    {
+      "id": "lieux",
+      "label": "Lieux",
+      "pairs": [
+        {
+          "civilian": "Plage",
+          "undercover": "Piscine",
+          "clue": "Endroit pour nager"
+        },
+        { "civilian": "Forêt", "undercover": "Jungle", "clue": "Milieu boisé" },
+        {
+          "civilian": "Cinéma",
+          "undercover": "Théâtre",
+          "clue": "Salle de spectacle"
+        },
+        {
+          "civilian": "Musée",
+          "undercover": "Galerie d'art",
+          "clue": "Lieu culturel"
+        },
+        {
+          "civilian": "Hôpital",
+          "undercover": "Clinique",
+          "clue": "Établissement de soins"
+        },
+        {
+          "civilian": "Marché",
+          "undercover": "Supermarché",
+          "clue": "Lieu d'achat"
+        },
+        {
+          "civilian": "Église",
+          "undercover": "Mosquée",
+          "clue": "Lieu de culte"
+        },
+        {
+          "civilian": "Aéroport",
+          "undercover": "Gare",
+          "clue": "Terminal de transport"
+        }
+      ]
+    },
+    {
+      "id": "objets",
+      "label": "Objets du quotidien",
+      "pairs": [
+        {
+          "civilian": "Téléphone",
+          "undercover": "Tablette",
+          "clue": "Écran tactile"
+        },
+        {
+          "civilian": "Stylo",
+          "undercover": "Crayon",
+          "clue": "Outil d'écriture"
+        },
+        {
+          "civilian": "Montre",
+          "undercover": "Réveil",
+          "clue": "Indique l'heure"
+        },
+        {
+          "civilian": "Parapluie",
+          "undercover": "Imperméable",
+          "clue": "Protection contre la pluie"
+        },
+        { "civilian": "Valise", "undercover": "Sac à dos", "clue": "Bagage" },
+        {
+          "civilian": "Miroir",
+          "undercover": "Vitre",
+          "clue": "Surface réfléchissante"
+        },
+        {
+          "civilian": "Lampe",
+          "undercover": "Bougie",
+          "clue": "Source de lumière"
+        },
+        {
+          "civilian": "Clé",
+          "undercover": "Cadenas",
+          "clue": "Système de fermeture"
+        }
+      ]
+    },
+    {
+      "id": "nature",
+      "label": "Nature",
+      "pairs": [
+        {
+          "civilian": "Volcan",
+          "undercover": "Geyser",
+          "clue": "Phénomène de chaleur terrestre"
+        },
+        {
+          "civilian": "Rivière",
+          "undercover": "Ruisseau",
+          "clue": "Cours d'eau"
+        },
+        {
+          "civilian": "Désert",
+          "undercover": "Steppe",
+          "clue": "Milieu aride"
+        },
+        {
+          "civilian": "Arc-en-ciel",
+          "undercover": "Aurore boréale",
+          "clue": "Phénomène lumineux"
+        },
+        {
+          "civilian": "Tornade",
+          "undercover": "Cyclone",
+          "clue": "Tempête tourbillonnante"
+        },
+        {
+          "civilian": "Glacier",
+          "undercover": "Iceberg",
+          "clue": "Masse de glace"
+        },
+        {
+          "civilian": "Séisme",
+          "undercover": "Tsunami",
+          "clue": "Catastrophe naturelle"
+        },
+        {
+          "civilian": "Rose",
+          "undercover": "Tulipe",
+          "clue": "Fleur ornementale"
+        }
+      ]
+    },
+    {
+      "id": "transports",
+      "label": "Transports",
+      "pairs": [
+        {
+          "civilian": "Voiture",
+          "undercover": "Camion",
+          "clue": "Véhicule routier"
+        },
+        { "civilian": "Avion", "undercover": "Hélicoptère", "clue": "Aéronef" },
+        { "civilian": "Bateau", "undercover": "Yacht", "clue": "Embarcation" },
+        {
+          "civilian": "Métro",
+          "undercover": "Tramway",
+          "clue": "Transport en commun urbain"
+        },
+        {
+          "civilian": "Moto",
+          "undercover": "Scooter",
+          "clue": "Deux roues motorisé"
+        },
+        {
+          "civilian": "Train",
+          "undercover": "TGV",
+          "clue": "Transport ferroviaire"
+        },
+        {
+          "civilian": "Fusée",
+          "undercover": "Navette spatiale",
+          "clue": "Engin spatial"
+        },
+        {
+          "civilian": "Canoë",
+          "undercover": "Kayak",
+          "clue": "Embarcation de pagaie"
+        }
+      ]
+    }
+  ]
+}
