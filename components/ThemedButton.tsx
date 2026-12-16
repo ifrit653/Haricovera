@@ -47,16 +47,26 @@ export default function ThemedButton({
       </ThemedText>
     </Link>
   ) : (
-    <Pressable style={[viewStyles, variantStyles[variant], style]} {...rest}>
+  <Pressable
+      accessibilityRole="button"
+      style={({ pressed }) => [
+        viewStyles,
+        variantStyles[variant],
+        pressed && { opacity: 0.7 },
+        style,
+      ]}
+      {...rest}
+      // The "disabled" look must also block presses.
+      disabled={variant === "disabled" || rest.disabled}
+    >
       <ThemedText
         variant={textVariant}
         color={resolvedTextColor}
         style={{ textAlign: "center" }}
       >
-        {" "}
-        {children}{" "}
+        {children}
       </ThemedText>
-    </Pressable>
+  </Pressable>
   );
 }
 
@@ -64,8 +74,8 @@ export default function ThemedButton({
 const sharedStyles = {
   borderRadius: 5,
   paddingHorizontal: 16,
-  paddingVertical: 15,
-  maxHeight: 42,
+  paddingVertical: 10,
+  minHeight: 44,
   justifyContent: "center",
   alignItems: "center",
   boxSizing: "border-box",
