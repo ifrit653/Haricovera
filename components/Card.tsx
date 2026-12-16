@@ -1,7 +1,6 @@
 import { useThemeColors } from "@/hooks/useThemeColors";
-import { FlexStyle, View, ViewStyle } from "react-native";
+import { FlexStyle, StyleSheet, View } from "react-native";
 
-const theme = useThemeColors();
 type Props = {
   horizontalAlign?: FlexStyle["justifyContent"];
   verticalAlign?: FlexStyle["alignItems"];
@@ -14,11 +13,16 @@ export default function Card({
   style,
   ...rest
 }: Props) {
+  const theme = useThemeColors();
   return (
     <View
       style={[
-        styles,
-        { alignItems: verticalAlign, justifyContent: horizontalAlign },
+        styles.base,
+        {
+          backgroundColor: theme.secondary,
+          alignItems: verticalAlign,
+          justifyContent: horizontalAlign,
+        },
         style,
       ]}
       {...rest}
@@ -28,9 +32,10 @@ export default function Card({
   );
 }
 
-const styles = {
-  minHeight: 42,
-  borderRadius: 5,
-  backgroundColor: theme.secondary,
-  paddingHorizontal: 16,
-} satisfies ViewStyle;
+const styles = StyleSheet.create({
+  base: {
+    minHeight: 44,
+    borderRadius: 5,
+    paddingHorizontal: 16,
+  },
+});
