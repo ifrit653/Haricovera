@@ -1,48 +1,67 @@
 import { Colors } from "@/constants/Colors";
 import { useThemeColors } from "@/hooks/useThemeColors";
-import { useFonts } from "expo-font";
+import { ReactNode } from "react";
 import { StyleSheet, Text, TextProps } from "react-native";
-const ImportFont = () => {
-  const [loaded] = useFonts({
-    comicy: require("../assets/fonts/comicy/Comicy.ttf"),
-    nextSunday: require("../assets/fonts/next_sunday/Next_Sunday.ttf"),
-  });
-  if (!loaded) {
-    return null;
-  }
-};
 
+// Fonts are loaded once in app/_layout.tsx.
 const styles = StyleSheet.create({
   title: {
-    fontFamily: "comicy",
+    fontFamily: "Comicy",
     fontSize: 40,
+  },
+  heading: {
+    fontFamily: "Comicy",
+    fontSize: 28,
   },
   body1: {
     fontFamily: "NextSunday",
     fontSize: 14,
   },
+  caption: {
+    fontFamily: "NextSunday",
+    fontSize: 12,
+  },
+  // Comicy has no accented letters, Next Sunday does.
+  accentFallback: {
+    fontFamily: "NextSunday",
+  },
 });
 export type ThemedTextProps = TextProps & {
-  variant?: keyof typeof styles;
+  variant?: "title" | "heading" | "body1" | "caption";
   color?: keyof (typeof Colors)["light"];
 };
+
+/** The plain text inside children (strings and numbers only). */
+function plainText(children: ReactNode): string {
+  if (typeof children === "string" || typeof children === "number")
+    return String(children);
+  if (Array.isArray(children)) return children.map(plainText).join("");
+  return "";
+}
+
+const hasNonAscii = (text: string) => /[^\x00-\x7F]/.test(text);
 
 export function ThemedText({
   variant,
   color,
   style,
+  children,
   ...rest
 }: ThemedTextProps) {
   const colors = useThemeColors();
-  ImportFont();
+  const usesComicy = variant === "title" || variant === "heading";
+  const needsAccents = usesComicy && hasNonAscii(plainText(children));
   return (
     <Text
       style={[
         styles[variant ?? "body1"],
+        needsAccents && styles.accentFallback,
         { color: colors[color ?? "primary"] },
         style,
       ]}
       {...rest}
-    ></Text>
+    >
+      {children}
+    </Text>
   );
 }
